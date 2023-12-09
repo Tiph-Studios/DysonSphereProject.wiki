@@ -4,7 +4,7 @@ Welcome to the DysonSphereProject wiki!
 
 Proposition: The mod will be separated into [n] tiers
 
-mod development will start with tier1 solar panels and an orbital collector in tier2.
+mod development will start with tier2 solar panels and an orbital collector in tier3.
 
 TIER 1: Mirrored heat collection
 - power towers & running super fast furnaces with collecting a ton of light (weapons?)
