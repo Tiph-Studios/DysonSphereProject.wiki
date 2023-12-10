@@ -44,6 +44,28 @@ Phase 0.3 will add a multiblock structure:
 - The Launcher will be a simple multiblock that launches 
 Once phase 0 is complete, much of the foundation it takes to develop a mod will be built. 
 
-Phase 1 will
+## Phase 0
+# Phase 0.0: MVP
+- A simple solar panel block that can be crafted from basic materials (glass panes, iron ingots and redstone) and delivers constant energy into a forge-compatible machine [using FE](https://ftb.fandom.com/wiki/Forge_Energy).
+- An item, Orbital Collector.
+- A functional block, the Warp Displacer. This block should accept FE and have an interface to consume Orbital Collectors, similar to an electric furnace or a scrapper. This places them in the sky. 
+- A functional block, the Ground Station. This block should generate FE proportional to how many orbital collectors are in the sky. 
+Learned skills: adding blocks, items, crafting recipes, block interfaces, FE, block-world interactions
 
+## Phase 1
+# Phase 1.0: Early game content
+- Add a few blocks:
+  - Water purifier: 
+    - Recipe: Machine frame, filter
+    - Uses: 
+      - water -> deionized water + salt, 
+  - Electrolyzer:
+    - Recipe: Machine frame, two electrodes, some glass
+    - Uses: 
+      - deionized water -> hydrogen + oxygen
+      - salt -> 
+- Add a few items:
+  - Machine frame (some iron and glass abomination)
+  - Electrode (charcoal and copper)
+  - 
 
