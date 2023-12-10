@@ -21,3 +21,29 @@ TIER 4: Swarm based power collection
 TIER 5: Ring based power collection 
 - structural lattices, space elevator
 
+The development will be broken up into numerous phases, in order to keep development focused and results driven. 
+
+## Phase 0
+Phase 0.0 will be focused on delivering a minimum viable product. 
+Features:
+- A simple solar panel block that can be crafted from basic materials (glass panes, iron ingots and redstone) and delivers constant energy into a forge-compatible machine [using FE](https://ftb.fandom.com/wiki/Forge_Energy).
+- An item, Orbital Collector.
+- A functional block, the Warp Displacer. This block should accept FE and have an interface to consume Orbital Collectors, similar to an electric furnace or a scrapper. This places them in the sky. 
+- A functional block, the Ground Station. This block should generate FE proportional to how many orbital collectors are in the sky. 
+
+Phase 0.1 will flesh out Phase 0 with some more proof-of-concept features. 
+- Solar panels & ground stations will have a varying FE output depending on the time of day. 
+- Also, solar panels, ground stations, & warp displacers should not work if not exposed to the sky (ignoring glass)
+
+Phase 0.2 will add some flare to the previous developments, while still adding some good proof of concept:
+- A simple animation should be added to the the Warp Displacer when it completes an action. 
+- A simple idle animation should run on the Ground Station when it is receiving power. 
+- A bright ring across the sky should form when more and more Orbital collectors are added. 
+
+Phase 0.3 will add a multiblock structure:
+- The Launcher will be a simple multiblock that launches 
+Once phase 0 is complete, much of the foundation it takes to develop a mod will be built. 
+
+Phase 1 will
+
+
